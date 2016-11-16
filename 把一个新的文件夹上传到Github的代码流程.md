@@ -8,7 +8,7 @@ git commit告诉git，文件提交到了本地的仓库。其中，-m后面输�
 4. $git remote add origin +仓库的SSH Key   
 远程库的名字就是origin,这步就是把一个已有的本地仓库与远程库关联。  
 5. $git push -u origin master:master(本地分支：远程分支)  
-第一次推送master分之的所有内容；此后，每次本地提交，使用git push origin master推送最新修改  
+第一次推送master分支的所有内容；此后，每次本地提交，使用git push origin master推送最新修改  
 6. $git clone +仓库的SSH Key  
 把远程库克隆到本地。  
 7. $git pull origin master:mater（远程分支：本地分支）     
