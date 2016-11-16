@@ -8,6 +8,6 @@ ls
 ### 显示当前目录  
 pwd
 ### cat命令  
-$cat filename:一次显示出整个文件，把文件在屏幕上直接打印出来  
+cat filename:一次显示出整个文件，把文件在屏幕上直接打印出来  
 ### 复制文件或目录  
-cp 
+如：cp myfile.txt /home/pungki/office  
