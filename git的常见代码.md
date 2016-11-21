@@ -31,5 +31,6 @@ $git merge --no--ff -m "merge with no--ff" dev（因为创建了新的commit，�
 29. $git push origin <tagname>:把某个标签推送到远程。也可以一次性推送全部尚未推送到远程的本地标签，即使用$git push origin --tags  
 30. 如果标签已经推送到远程，要删除远程标签就麻烦一些。先从本地删除：$git tag -d v1.0,然后从远程删除。删除命令是push，$git push origin :refs/tags/<tagname>
 31. 在本地目录下关联远程仓库：git remote add origin +SSH Key 
-取消本地目录下关联的远程仓库：git remote remove origin
+取消本地目录下关联的远程仓库：git remote remove origin  
+32.$git add --all:添加所有的文件夹里面的文件到本地仓库
  
