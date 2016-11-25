@@ -32,5 +32,9 @@ $git merge --no--ff -m "merge with no--ff" dev（因为创建了新的commit，�
 30. 如果标签已经推送到远程，要删除远程标签就麻烦一些。先从本地删除：$git tag -d v1.0,然后从远程删除。删除命令是push，$git push origin :refs/tags/<tagname>
 31. 在本地目录下关联远程仓库：git remote add origin +SSH Key 
 取消本地目录下关联的远程仓库：git remote remove origin  
-32. $git add --all:添加所有的文件夹里面的文件到本地仓库
+32. $git add --all:添加所有的文件夹里面的文件到本地仓库   
+33. $git show:显示最后一次commit修改的内容，具体的代码改动情况。    
+34. $git(回车):会得到一系列的关于git的常用指令和解释。  
+35. $git fetch：  
+
  
