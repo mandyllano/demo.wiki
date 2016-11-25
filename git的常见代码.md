@@ -35,6 +35,7 @@ $git merge --no--ff -m "merge with no--ff" dev（因为创建了新的commit，�
 32. $git add --all:添加所有的文件夹里面的文件到本地仓库   
 33. $git show:显示最后一次commit修改的内容，具体的代码改动情况。    
 34. $git(回车):会得到一系列的关于git的常用指令和解释。  
-35. $git fetch：  
+35. $git fetch：详见http://www.csdn.net/article/2014-06-17/2820265-git  
+35. git pull = git fetch +merge to local  
 
  
