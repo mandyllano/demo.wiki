@@ -11,5 +11,5 @@ git commit告诉git，文件提交到了本地的仓库。其中，-m后面输�
 第一次推送master分支的所有内容；此后，每次本地提交，使用git push origin master推送最新修改  
 6. $git clone +仓库的SSH Key  
 把远程库克隆到本地。  
-7. $git pull origin master:mater（远程分支：本地分支）     
+7. $git pull origin master（远程库  本地分支）     
  
