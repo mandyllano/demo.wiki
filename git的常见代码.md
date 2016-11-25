@@ -35,7 +35,7 @@ $git merge --no--ff -m "merge with no--ff" dev（因为创建了新的commit，�
 32. $git add --all:添加所有的文件夹里面的文件到本地仓库   
 33. $git show:显示最后一次commit修改的内容，具体的代码改动情况。    
 34. $git(回车):会得到一系列的关于git的常用指令和解释。  
-35. $git fetch：详见http://www.csdn.net/article/2014-06-17/2820265-git  
+35. $git fetch：详见http://www.csdn.net/article/2014-06-17/2820265-git    git fetch通常用来查看其他人的进程，因为它取回的代码对你本地的开发代码没有影响。git fetch origin master：取回origin主机的master分支。所取回的更新在本地主机上要用“远程主机名/分支名”的形式读取。比如，origin主机的master，就要用origin/master读取。git merge origin/master：在本地分支上合并origin/master   
 35. git pull = git fetch +merge to local  
 
  
