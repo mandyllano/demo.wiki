@@ -7,7 +7,7 @@
 7. 除了手动撤销修改，也可以使用git命令来撤销修改。$git checkout -- file：把file文件在工作区的修改全部撤销。如果该文件自修改之后还没有被放到暂存区，那么就撤销到和版本库一样的状态。如果该文件已经添加到暂存区，又作了修改，现在撤销修改就回到添加到暂存区后的状态。   
 8. 在git add到暂存区之后，想撤销，使用$git reset HEAD demo.html：可以把暂存区的修改撤销掉，重新放回工作区。git reset命令既可以回退版本，也可以把暂存区的修改回退到工作区。HEAD表示最新的版本。然后再使用git checkout -- demo.html再丢弃工作区的修改。  
 9. rm demo.html：删除demo.html文件。  
-10. $git rm demo.html:从版本库中删除demo.html文件。 
+10. $git rm demo.html:从版本库中删除demo.html文件。git remove -r 文件夹:删掉本地仓库里的文件夹 
 11. $git branch dev:创建一个名字为dev的分支  
 12. $git checkout dev:切换到dev分支上。以上两条代码可以合并，$git checkout -b dev:表示创建并切换分支  
 13. $git branch:查看当前分支。（当前分支前会标有一个*号）  
